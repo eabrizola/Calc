@@ -1,0 +1,4 @@
+// Embute o manifesto no .exe com o ID 2 (o ID 1 já é usado pelo manifesto padrão do MinGW).
+// O programa ativa este manifesto ao iniciar, em ativarVisualModerno().
+// 24 = RT_MANIFEST.
+2 24 "calculadora.manifest"

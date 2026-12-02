@@ -1,0 +1,21 @@
+# Executáveis e arquivos gerados pela compilação
+*.exe
+*.o
+*.jar
+*.class
+
+# C#
+bin/
+obj/
+
+# Rust
+target/
+
+# TypeScript: calculadora.js é gerado a partir de calculadora.ts (npx -p typescript tsc)
+TypeScript/visual/calculadora.js
+
+# Python
+__pycache__/
+
+# Node
+node_modules/
